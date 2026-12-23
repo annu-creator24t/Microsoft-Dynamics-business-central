@@ -1,0 +1,17 @@
+
+{
+  "id": "a81d42c0-9b32-4a71-b561-2f6e90c4a321",
+  "name": "Sales Summary Report",
+  "publisher": "Sanjeev",
+  "version": "1.0.0.0",
+  "brief": "A simple sales reporting experiment",
+  "description": "First AL and RDLC report experiment",
+  "platform": "1.0.0.0",
+  "application": "1.0.0.0",
+  "idRanges": [
+    {
+      "from": 60100,
+      "to": 60900
+    }
+  ]
+}
